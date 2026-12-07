@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="T1045NY" info="Bejelentő és változásbejelentő lap közérdekű nyugdíjas szövetkezet biztosítottnak nem minősülő, megállapodás keretében közreműködő tagjáról" mainDocumentId="T1045NY" major="1" minor="0" mukodesiMod="CSEMPES" name="T1045NY" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="Bejelentés és változásbejelentés közérdekű nyugdíjas szövetkezet biztosítottnak nem minősülő, megállapodás keretében közreműködő tagjáról" webName="Nyugdíjas szövetkezet atipikus foglalkoztatásának bejelentése" webOnell="false">
+    <Form id="T1045NY" name="T1045NY" webDefaultLength="4" webInfo="Bejelentés és változásbejelentés közérdekű nyugdíjas szövetkezet biztosítottnak nem minősülő, megállapodás keretében közreműködő tagjáról" webName="Nyugdíjas szövetkezet atipikus foglalkoztatásának bejelentése">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <DynGroup chainId="120010">
+            <SimpleView defaultView="LIST">
+                <SimpleViewItem grid="10" hdText="900000">
+                    <fid>0BXXXXC0003AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="2" hdText="900001">
+                    <fid>0BXXXXC0004AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="2" hdText="900002">
+                    <fid>0BXXXXC0005AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="3" hdText="900003">
+                    <fid>0BXXXXC0005BA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="3" hdText="900004">
+                    <fid>0BXXXXC0006AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="5" hdText="900005">
+                    <fid>0BXXXXC0007AA</fid>
+                </SimpleViewItem>
+                <SimpleViewItem grid="5" hdText="900006">
+                    <fid>0BXXXXC0008AA</fid>
+                </SimpleViewItem>
+            </SimpleView>
+        </DynGroup>
+        <DynamicStructure id="120011" maxCount="999">
+            <PartIndex fgId="120011" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120002" name="Azonosító adatok" wId="FG1">
+            <FGFunction name="fgNew"/>
+            <Fid>0A0001C0001AA</Fid>
+            <Fid>0A0001C0002AA</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C0001AA" label="Szövetkezet megnevezése" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[Főlap]A1" webLength="10" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C0002AA" label="Adószáma" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[Főlap]A2" webLength="2" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120004" name="A jogelőd és a jogutód szövetkezet adatai" wId="FG2">
+            <FGFunction btnLabel="Új" name="fgNew"/>
+            <FGFunction btnLabel="Változásbejelentés" name="fgModify"/>
+            <FGFunction btnLabel="Törlés" name="fgDelete"/>
+            <Fid>120015</Fid>
+            <Fid>0A0001D0005AA</Fid>
+            <Fid>0A0001D0006AA</Fid>
+            <Fid>120016</Fid>
+            <Fid>0A0001D0007AA</Fid>
+            <Fid>0A0001D0008AA</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG2_G1_V1">
+                    <Field id="120015" label="A jogelőd szövetkezet" mandatory="false" readonly="false" searcher="false" style="text--size-16 text--bold" type="LABEL" webLength="4" wId="FG2_G1_V1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                </Layout>
+                <Layout type="INLINE" wId="FG2_G1_I2">
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG2_G1_I2_IG1">
+                        <Field id="0A0001D0005AA" label="megnevezése" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[Főlap]A5" webLength="10" wId="FG2_G1_I2_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_G1_I2_IG2">
+                        <Field id="0A0001D0006AA" label="adószáma" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[Főlap]A6" webLength="2" wId="FG2_G1_I2_IG2_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG2_G2">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG2_G2_V1">
+                    <Field id="120016" label="A jogutód szövetkezet" mandatory="false" readonly="false" searcher="false" style="text--size-16 text--bold" type="LABEL" webLength="4" wId="FG2_G2_V1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                </Layout>
+                <Layout type="INLINE" wId="FG2_G2_I2">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G2_I2_IG1">
+                        <Field id="0A0001D0007AA" label="megalakulásának napja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[Főlap]A7" webLength="4" wId="FG2_G2_I2_IG1_F1" calculated="false" default="false" help="D_23310.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G2_I2_IG2">
+                        <Field id="0A0001D0008AA" label="jogutódlásának napja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[Főlap]A8" webLength="4" wId="FG2_G2_I2_IG2_F1" calculated="false" default="false" help="D_23311.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120007" name="Jogutódlással kapcsolatos nyilatkozatok" wId="FG3">
+            <FGFunction btnLabel="Új" name="fgNew"/>
+            <FGFunction btnLabel="Változásbejelentés" name="fgModify"/>
+            <FGFunction btnLabel="Törlés" name="fgDelete"/>
+            <Fid>0A0001D0003AA</Fid>
+            <Fid>0A0001D0004AA</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH1">
+                        <Field id="0A0001D0003AA" label="Jelölje, ha az új jogviszonyra vonatkozó bejelentést az Art. 1. sz. melléklet 3.3. pontja alapján a foglalkoztató  közérdekű nyugdíjas-szövetkezetének jogutódlása miatt nyújtja be!" labelGrid="11" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[Főlap]A3" webLength="1" wId="FG3_G1_I1_IGH1_F1" calculated="false" default="false" help="D_23306.html" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH2">
+                        <Field id="0A0001D0004AA" label="Jelölje, ha a bejelentés a jogelődnél korábban fennálló jogviszonyra / jogviszonyokra vonatkozik és visszamenőleges pótlás vagy korrekció miatt nyújtja be!" labelGrid="11" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[Főlap]A4" webLength="1" wId="FG3_G1_I1_IGH2_F1" calculated="false" default="false" help="D_23307.html" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120010" chainView="VERTICAL" defaultGroup="false" index="3" maxCount="999" nextId="120011" toggleSwitch="true" type="DYNAMIC" fgroupType="NORMAL" id="120011" name="A szövetkezeti tag azonosító és jogviszony adatai" wId="FG4">
+            <FGFunction btnLabel="Új jogviszony" name="fgNew"/>
+            <FGFunction btnLabel="Változásbejelentés" name="fgModify"/>
+            <FGFunction btnLabel="Azonosító adatok betöltése" name="fgAdjust"/>
+            <FGFunction btnLabel="Korábbi bejelentés törlése" name="fgDelete"/>
+            <Fid>0BXXXXC0001AA</Fid>
+            <Fid>0BXXXXC0002AA</Fid>
+            <Fid>0BXXXXC0003AA</Fid>
+            <Fid>0BXXXXC0004AA</Fid>
+            <Fid>0BXXXXC0005AA</Fid>
+            <Fid>0BXXXXC0005BA</Fid>
+            <Fid>0BXXXXC0006AA</Fid>
+            <Fid>0BXXXXC0007AA</Fid>
+            <Fid>0BXXXXC0008AA</Fid>
+            <Fid>0BXXXXC0008BA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG4_G1">
+                <Layout type="INLINE" wId="FG4_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_I1_IG1">
+                        <Field id="0BXXXXC0001AA" label="Bejelentés jellege" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[p35]A1" webLength="2" wId="FG4_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_3202.html" irids="8" mask="#" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G1_I1_IG2">
+                        <Field id="0BXXXXC0002AA" label="Hibás bejelentés iktatószáma" labelGrid="4" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[p35]A2" webLength="4" wId="FG4_G1_I1_IG2_F1" calculated="false" default="false" help="D_23312.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG4_G1_I1_IG3">
+                        <Field id="0BXXXXC0003AA" label="Tag neve" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[p35]A3" webLength="10" wId="FG4_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_I1_IG4">
+                        <Field id="0BXXXXC0004AA" label="Adóazonosító jele" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="true" type="TEXT" vid="[p35]A4" webLength="2" wId="FG4_G1_I1_IG4_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_I1_IG5">
+                        <Field id="0BXXXXC0005AA" label="Taj száma" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[p35]A5" webLength="2" wId="FG4_G1_I1_IG5_F1" calculated="false" default="false" help="D_3257.html" irids="3" mask="###.###.###" maxLength="11" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_G1_I1_IG6">
+                        <Field id="0BXXXXC0005BA" label="Jelölje, ha a tagnak nincs tajszáma!" labelGrid="3" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[p35]B5" webLength="3" wId="FG4_G1_I1_IG6_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_G1_I1_IG7">
+                        <Field id="0BXXXXC0006AA" label="Nyugdíjfolyósítási törzsszáma" labelGrid="3" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[p35]A6" webLength="3" wId="FG4_G1_I1_IG7_F1" calculated="false" default="false" irids="8" mask="###-#####-#" maxLength="11" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG4_G2">
+                <Layout type="INLINE" wId="FG4_G2_I1">
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG4_G2_I1_IG1">
+                        <Field id="0BXXXXC0007AA" label="Tagsági megállapodás megkötésének napja" labelGrid="5" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[p35]A7" webLength="5" wId="FG4_G2_I1_IG1_F1" calculated="false" default="false" help="D_3647.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG4_G2_I1_IG2">
+                        <Field id="0BXXXXC0008AA" label="A szövetkezeti tagi jogviszony megszűnésének napja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[p35]A8" webLength="5" wId="FG4_G2_I1_IG2_F1" calculated="false" default="false" help="D_23313.html" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG4_G3">
+                <Layout type="INLINE" wId="FG4_G3_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG4_G3_I1_IGH1">
+                        <Field id="0BXXXXC0008BA" label="Korábban bejelentett jogviszonyt logikailag töröljük a tag vonatkozásában, mivel a foglalkoztatás nem jött létre." labelGrid="10" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[p35]B8" webLength="2" wId="FG4_G3_I1_IGH1_F1" calculated="false" default="false" help="D_23314.html" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="4" id="120015" style="text--size-16 text--bold" label="A jogelőd szövetkezet"/>
+        <GuiLabel grid="4" id="120016" style="text--size-16 text--bold" label="A jogutód szövetkezet"/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Languages>
+            <LanguageCode>HU</LanguageCode>
+            <Language default="true" value="HU">
+                <Text id="900000" value="Neve"/>
+                <Text id="900001" value="Adóazonosító jele"/>
+                <Text id="900002" value="TAJ száma"/>
+                <Text id="900003" value="TAJ szám nélküli"/>
+                <Text id="900004" value="Nyugdíjf. törzsszáma"/>
+                <Text id="900005" value="Megkötés napja"/>
+                <Text id="900006" value="Megszűnés napja"/>
+            </Language>
+        </Languages>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem icon="icon-summary-personaldetails.png" id="120001" leaf="true" name="AZONOSÍTÓ ADATOK" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120003.html" icon="icon-summary-documents.png" id="120003" leaf="true" name="Jogutódlással kapcsolatos bejelentés" parentId="ROOT_MENUITEM" pos="2" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120004</FieldGroupId>
+                    <FieldGroupId>120007</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120009" leaf="true" name="Szövetkezeti tag bejelentése, korábbi bejelentés módosítása/törlése" parentId="ROOT_MENUITEM" pos="3" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120011</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120003"/>
+                <TileMenuItem id="120009"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>64</CalcId>
+            <Msg>Az adatbejelentésnek legalább egy bejelenteni kívánt jogviszony adatait kell tartalmaznia. (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="3" msgLevel="warning">
+            <CalcId>47</CalcId>
+            <Msg>(Hibakód=&lt;m006&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>45</CalcId>
+            <Msg>Kérjük adja meg a szövetkezet nevét! (Hibakód=&lt;M019&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>48</CalcId>
+            <Msg>A szövetkezet megnevezésének és adószámának megadása kötelező! (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>6</CalcId>
+            <Msg>Kérjük adja meg a szövetkezet adószámát! (Hibakód=&lt;M018&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>7</CalcId>
+            <Msg>A megadott adószám hibás. (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="fatalerror">
+            <CalcId>8</CalcId>
+            <Msg>A bejelentés nem vonatkozhat egyszerre jogutódlásra és a jogelődnél korábban fennálló jogviszony korrekciójára / pótlására. (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="fatalerror">
+            <CalcId>16</CalcId>
+            <Msg>A bejelentő és a jogelőd iskolaszövetkezet adószáma nem egyezhet meg. (Hibakód=&lt;M024&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>15</CalcId>
+            <Msg>A jogelőd szövetkezet adószáma hibás. (Hibakód=&lt;M023&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>60</CalcId>
+            <Msg>A jogelőd adatainak kitöltése esetén meg kell határozni, hogy a bejelentés jogutódlásra vonatkozik, avagy a jogelődnél korábban fennálló jogviszony visszamenőleges korrekciója vagy pótlására. (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>61</CalcId>
+            <Msg>A jogelőd adatainak kitöltése kötelező, figyelemmel a jogutódlással kapcsolatos nyilatkozat(ok)ra. (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>62</CalcId>
+            <Msg>A jogutódlással kapcsolatban valamennyi adat megadása kötelező. (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>63</CalcId>
+            <Msg>A jogutódlás napja nem lehet korábbi, mint a jogutód szövetkezet megalakulásának napja. (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="warning">
+            <CalcId>42</CalcId>
+            <Msg>Az Ön által megadott telefonszám valószínűleg hibás, kérem ellenőrizze a bejelenteni kívánt telefonszámot. (Hibakód=&lt;1068501/M015&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="warning">
+            <CalcId>41</CalcId>
+            <Msg>Kérjük az ügyintéző nevét és elérhetőségét (telefonszámát) egyaránt szíveskedjen megadni a későbbi könnyebb ügyintézés, egyeztetés érdekében. (Hibakód=&lt;1068502/M016&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="fatalerror">
+            <CalcId>23</CalcId>
+            <Msg>Kérjük a bejelentés során adja meg a bejelentés jellegét, ennek hiányában a bejelentés nem lehetséges. (Hibakód=&lt;K006&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="fatalerror">
+            <CalcId>24</CalcId>
+            <Msg>A bejelentés jellege csak U, V és T lehet, kérjük javítsa bejelentését. (Hibakód=&lt;K019&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="warning">
+            <CalcId>52</CalcId>
+            <Msg>Ha változásbejelentést jelöl, akkor kérem jelölje a jogviszony zárást, vagy a javítani kívánt  nyugdíjas törzsszámot, TAJ számot. A jogviszony kezdet változása esetén kérjük törölje a korábbi jogviszonyát és nyújtson be új bejelentést a helyes kezdettel. (Hibakód=&lt;K009&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>26</CalcId>
+            <Msg>A megadott iktatószám hibás. (Hibakód=&lt;K013&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="warning">
+            <CalcId>57</CalcId>
+            <Msg>Ha korábban bejelentett jogviszonyát kívánja javítani, akkor kérjük, hogy adja meg a hibás adatlap iktatószámát és javítsa a korábban hibásan bejelentett adatot. NAV felhívás hiányában csak a szövetkezet megnevezése, a tag tajszáma, nyugdíjfolyósítási törzsszáma  és megszűnésének napja javítható. (Hibakód=&lt;K029&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>28</CalcId>
+            <Msg>A szövetkezeti tag adóazonosító jele hibás, kérjük javítsa. (Hibakód=&lt;K002&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>29</CalcId>
+            <Msg>A szövetkezeti tag tajszáma hibás, kérjük javítsa. (Hibakód=&lt;K004&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="fatalerror">
+            <CalcId>40</CalcId>
+            <Msg>A TAJ szám rovat és a tag TAJ számmal nem rendelkezik nyilatkozat párhuzamos kitöltése nem megengedett. (Hibakód=&lt;K005&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="fatalerror">
+            <CalcId>49</CalcId>
+            <Msg>A szövetkezeti tag adatainak megadása kötelező (név, adóazonosító jel, nyudíjfolyósítási törzsszáma, társadalombiztosítási azonosító jel vagy a TAJ szám hiányáról szóló nyilatkozat), kérjük javítsa bejelentését. (Hibakód=&lt;K001&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="fatalerror">
+            <CalcId>50</CalcId>
+            <Msg>Kérjük új jogviszony bejelentése esetén szíveskedjen megadni a megállapodás megkötésének napját. (Hibakód=&lt;K007&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="error">
+            <CalcId>58</CalcId>
+            <Msg>A megadott foglalkozatott szövetkezeti tag a bejelentésben több pótlapon is szerepel "U" bejelentés típussal és azonos munkaviszony kezdettel. (Hibakód=&lt;K027&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>53</CalcId>
+            <Msg>Változásbejelentés (V) esetén a megállapodás megkötésének napját minden esetben kötelező megadni. (Hibakód=&lt;K010&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="error">
+            <CalcId>54</CalcId>
+            <Msg>A 2017. évi CL. törvény 1. melléklet 14. pontja alapján a tagsági megállapodás megkötésének napján kell bejelenteni a szövetkezet biztosítottnak nem minősülő tagját, a bejelentést megelőzően a tag foglalkoztatása nem lehetséges. (Hibakód=&lt;K020&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="fatalerror">
+            <CalcId>38</CalcId>
+            <Msg>A szövetkezettel fennálló jogviszony megszűnésének napja nem lehet korábbi, mint a szövetkezettel kötött tagsági megállapodás megkötésének napja. (Hibakód=&lt;K015&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="error">
+            <CalcId>59</CalcId>
+            <Msg>A megállapodás megkötésének napja nem lehet korábbi, mint a bejelentés napja, kivéve hibajavítás/módosítás/törlés esetét. (Hibakód=&lt;K028&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="fatalerror">
+            <CalcId>51</CalcId>
+            <Msg>Korábban bejelentett jogviszony törlése esetén szíveskedjen megadni a megállapodás megkötésének napját és jelezze a korábbi bejelentése visszavonási szándékát a foglalkoztatás meghiúsulása miatt. (Hibakód=&lt;K008&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="fatalerror">
+            <CalcId>55</CalcId>
+            <Msg>Téves bejelentés törlését kizárólag T bejelentés jelleg esetén lehet kérni. (Hibakód=&lt;K022&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="warning">
+            <CalcId>56</CalcId>
+            <Msg>Tájékoztatjuk, hogy logikai törlés esetén korábbi bejelentése visszamenőlegesen törlésre kerül a szövetkezeti tag vonatkozásában, mintha a szövetkezeti tagi megállapodása létre sem jött volna. (Hibakód=&lt;K023&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="warning">
+            <CalcId>3</CalcId>
+            <Msg>. (Hibakód=&lt;M025&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>2</CalcId>
+            <Msg>Az adatlaphoz csatolt pótlapok száma manuálisan nem módosítható, az adatlap főlapján szereplő bejelenteni kívánt pótlapszám hibás. (Hibakód=&lt;1068526/M017&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120004</SearchFieldGroupId>
+        <SearchFieldGroupId>120007</SearchFieldGroupId>
+        <SearchFieldGroupId>120011</SearchFieldGroupId>
+        <SearchWidget id="1" searchBindingType="FIELDGROUP" searchInterruptible="true" searchWidgetBinding="120011" szakrendszerType="ANYK" widgetType="BIZTOSITOTT_ADATOK">
+            <Search dojoType="Textbox" fid="0BXXXXC0004AA" label="Adóazonosító jel" name="ADOAZ" normalizedName="adoaz" required="false" type="INPUT" searcher="true" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+            <SearchResult defaultViewType="TITLE" resultCopyType="RECORDS" showResultType="NONE"/>
+            <SearchViewType>MASTERDATA</SearchViewType>
+        </SearchWidget>
+        <ValuesList id="71994082" index="1">
+            <List>U=új bejelentés</List>
+            <List>V=változás</List>
+            <List>T=törlés</List>
+            <Value>U</Value>
+            <Value>V</Value>
+            <Value>T</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
